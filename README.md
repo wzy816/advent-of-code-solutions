@@ -2,6 +2,8 @@
 
 <https://adventofcode.com/>
 
+> **2026 onward:** solved by an AI agent, not by hand — see [AGENTS.md](AGENTS.md).
+
 ## 2025
 
 ![](./2025/calendar.png)

@@ -1,1 +1,7 @@
 .DS_Store
+cookie.txt
+cookie.json
+.cache/
+__pycache__/
+*.pyc
+.dsh/
