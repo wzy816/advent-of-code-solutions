@@ -73,3 +73,11 @@ challenge, relaunches headless Chrome (`--no-sandbox`, throwaway profile in
 - `cookie.json`, `cookie.txt`, `.cache/` are gitignored; never print cookie values.
 - If refresh fails, the `session` cookie itself is dead — ask for a fresh
   browser export of `cookie.json`; do not retry curl with different UAs.
+
+## Calendar screenshots
+
+`python3 tools/calendar_shot.py <year>` loads the logged-in calendar in headless
+Chrome and writes its artwork, cropped to the ink box at 2x, to
+`<year>/calendar.png`. Some years animate the calendar (2026: the train); `--delay`
+chooses the frame. Then add `## <year>` and `![](./<year>/calendar.png)` to
+`README.md`.
